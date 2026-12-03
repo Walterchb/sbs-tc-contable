@@ -1,47 +1,42 @@
 {
   "schema": "sbs_tc_promedio.v2",
   "source_url": "https://www.sbs.gob.pe/app/pp/sistip_portal/paginas/publicacion/tipocambiopromedio.aspx",
-  "fecha_publicada": "01/12/2026",
-  "fecha_iso": "2026-12-01",
-  "generated_utc": "2026-12-02T04:12:41.958082+00:00",
+  "fecha_publicada": "02/12/2026",
+  "fecha_iso": "2026-12-02",
+  "generated_utc": "2026-12-03T04:45:53.473930+00:00",
   "source_used": "directo",
-  "hash": "dbec2a5c12151d717c75755cdbb46cc8c3c4fe3c199912015aa9b91b7e153296",
+  "hash": "a361996fd0d4d484c494c61e6b9c53856696298eac41388f4434eb3a807a4b2d",
   "tc_fix": 3.4734,
   "oferta_demanda": [
     {
       "moneda": "Dólar de N.A.",
-      "compra": 3.468,
-      "venta": 3.476
+      "compra": 3.471,
+      "venta": 3.477
     },
     {
       "moneda": "Dólar Canadiense",
-      "compra": 2.096,
-      "venta": 2.769
+      "compra": 2.45,
+      "venta": 0.003
     },
     {
       "moneda": "Libra Esterlina",
-      "compra": null,
-      "venta": 4.549
-    },
-    {
-      "moneda": "Yen Japonés",
-      "compra": null,
-      "venta": 0.023
+      "compra": 4.438,
+      "venta": 4.561
     },
     {
       "moneda": "Peso Mexicano",
-      "compra": 0.176,
+      "compra": 0.177,
       "venta": 0.177
     },
     {
       "moneda": "Franco Suizo",
-      "compra": 4.0,
-      "venta": 4.275
+      "compra": 3.77,
+      "venta": 4.461
     },
     {
       "moneda": "Euro",
-      "compra": 3.606,
-      "venta": 3.822
+      "compra": 3.525,
+      "venta": 3.812
     }
   ],
   "mesa_bcr": [
