@@ -1,10 +1,10 @@
 {
   "schema": "sbs_tc_promedio_history.v1",
-  "generated_utc": "2026-12-03T04:45:53.480901+00:00",
-  "count_dates": 190,
+  "generated_utc": "2026-12-04T05:49:08.623559+00:00",
+  "count_dates": 191,
   "range": {
     "from": "2026-01-05",
-    "to": "2026-12-02"
+    "to": "2026-12-03"
   },
   "dates": [
     {
@@ -1712,6 +1712,15 @@
       "fecha_iso": "2026-12-02",
       "fecha_publicada": "02/12/2026",
       "file": "sbs_tc_promedio_2026-12-02.json",
+      "rows_oferta_demanda": 6,
+      "rows_mesa_bcr": 2,
+      "rows_mercado_profesional": 1,
+      "source_used": "directo"
+    },
+    {
+      "fecha_iso": "2026-12-03",
+      "fecha_publicada": "03/12/2026",
+      "file": "sbs_tc_promedio_2026-12-03.json",
       "rows_oferta_demanda": 6,
       "rows_mesa_bcr": 2,
       "rows_mercado_profesional": 1,
@@ -23856,6 +23865,114 @@
       "compra": null,
       "venta": null,
       "promedio_ponderado": 3.4734,
+      "minimo": null,
+      "maximo": null
+    },
+    {
+      "fecha_iso": "2026-12-03",
+      "fecha_publicada": "03/12/2026",
+      "tipo": "oferta_demanda",
+      "moneda": "Dólar de N.A.",
+      "operacion": null,
+      "compra": 3.473,
+      "venta": 3.477,
+      "promedio_ponderado": null,
+      "minimo": null,
+      "maximo": null
+    },
+    {
+      "fecha_iso": "2026-12-03",
+      "fecha_publicada": "03/12/2026",
+      "tipo": "oferta_demanda",
+      "moneda": "Dólar Canadiense",
+      "operacion": null,
+      "compra": 2.328,
+      "venta": 2.628,
+      "promedio_ponderado": null,
+      "minimo": null,
+      "maximo": null
+    },
+    {
+      "fecha_iso": "2026-12-03",
+      "fecha_publicada": "03/12/2026",
+      "tipo": "oferta_demanda",
+      "moneda": "Libra Esterlina",
+      "operacion": null,
+      "compra": 4.227,
+      "venta": 4.619,
+      "promedio_ponderado": null,
+      "minimo": null,
+      "maximo": null
+    },
+    {
+      "fecha_iso": "2026-12-03",
+      "fecha_publicada": "03/12/2026",
+      "tipo": "oferta_demanda",
+      "moneda": "Peso Mexicano",
+      "operacion": null,
+      "compra": 0.174,
+      "venta": 0.178,
+      "promedio_ponderado": null,
+      "minimo": null,
+      "maximo": null
+    },
+    {
+      "fecha_iso": "2026-12-03",
+      "fecha_publicada": "03/12/2026",
+      "tipo": "oferta_demanda",
+      "moneda": "Franco Suizo",
+      "operacion": null,
+      "compra": 3.921,
+      "venta": 4.258,
+      "promedio_ponderado": null,
+      "minimo": null,
+      "maximo": null
+    },
+    {
+      "fecha_iso": "2026-12-03",
+      "fecha_publicada": "03/12/2026",
+      "tipo": "oferta_demanda",
+      "moneda": "Euro",
+      "operacion": null,
+      "compra": 3.617,
+      "venta": 3.964,
+      "promedio_ponderado": null,
+      "minimo": null,
+      "maximo": null
+    },
+    {
+      "fecha_iso": "2026-12-03",
+      "fecha_publicada": "03/12/2026",
+      "tipo": "mesa_bcr",
+      "moneda": "Dólar de N.A.",
+      "operacion": "VENTA",
+      "compra": null,
+      "venta": null,
+      "promedio_ponderado": null,
+      "minimo": null,
+      "maximo": null
+    },
+    {
+      "fecha_iso": "2026-12-03",
+      "fecha_publicada": "03/12/2026",
+      "tipo": "mesa_bcr",
+      "moneda": "Dólar de N.A.",
+      "operacion": "COMPRA",
+      "compra": null,
+      "venta": null,
+      "promedio_ponderado": null,
+      "minimo": null,
+      "maximo": null
+    },
+    {
+      "fecha_iso": "2026-12-03",
+      "fecha_publicada": "03/12/2026",
+      "tipo": "mercado_profesional",
+      "moneda": "Dólar de N.A.",
+      "operacion": null,
+      "compra": null,
+      "venta": null,
+      "promedio_ponderado": 3.4746,
       "minimo": null,
       "maximo": null
     }
