@@ -1,6 +1,6 @@
 {
   "schema": "tc_contable_history.v1",
-  "generated_utc": "2026-12-09T05:57:42.285633+00:00",
+  "generated_utc": "2026-12-09T06:22:43.795479+00:00",
   "source": "data/tc_contable_YYYY-MM-DD.json",
   "count_dates": 202,
   "range": {
