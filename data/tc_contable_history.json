@@ -1,11 +1,11 @@
 {
   "schema": "tc_contable_history.v1",
-  "generated_utc": "2026-12-10T15:07:27.560530+00:00",
+  "generated_utc": "2026-12-11T03:19:47.510478+00:00",
   "source": "data/tc_contable_YYYY-MM-DD.json",
-  "count_dates": 202,
+  "count_dates": 203,
   "range": {
     "from": "2026-02-13",
-    "to": "2026-12-07"
+    "to": "2026-12-10"
   },
   "pairs": [
     "USDPEN",
@@ -5689,6 +5689,34 @@
       "TRYUSD": 0.019605990783410136,
       "EURUSD": 1.0873110599078342,
       "UYUUSD": 0.024330933179723502
+    },
+    {
+      "fecha_iso": "2026-12-10",
+      "fecha_publicada": "10/12/2026",
+      "USDPEN": 3.473,
+      "ARSUSD": 0.000615030233227757,
+      "AUDUSD": 0.6516780881082638,
+      "BOBUSD": 0.0829879067088972,
+      "BRLUSD": 0.17352692196947883,
+      "CADUSD": 0.69449294558019,
+      "CLPUSD": 0.0009619925136769363,
+      "CNHUSD": 0.14976792398502736,
+      "COPUSD": 0.0002830405989058451,
+      "KRWUSD": 0.0007509357903829543,
+      "HKDUSD": 0.1276570688165851,
+      "INRUSD": 0.010780017276130148,
+      "JPYUSD": 0.006190037431615318,
+      "MXNUSD": 0.05002994529225453,
+      "NOKUSD": 0.10080391592283329,
+      "PYGUSD": 0.0001600921393607832,
+      "GBPUSD": 1.292824935214512,
+      "SGDUSD": 0.7710691045205874,
+      "SEKUSD": 0.09553296861503024,
+      "CHFUSD": 1.1570060466455514,
+      "THBUSD": 0.029393031960840775,
+      "TRYUSD": 0.01957299164987043,
+      "EURUSD": 1.0785159804203859,
+      "UYUUSD": 0.024213072271811114
     }
   ],
   "observations": [
@@ -58041,6 +58069,266 @@
       "moneda": "Peso Uruguayo",
       "tc_pen": 0.084477,
       "tc_usd": 0.024330933179723502
+    },
+    {
+      "fecha_iso": "2026-12-10",
+      "fecha_publicada": "10/12/2026",
+      "code": "ARS",
+      "pair": "ARSUSD",
+      "pais": "Argentina",
+      "moneda": "Peso Argentino",
+      "tc_pen": 0.002136,
+      "tc_usd": 0.000615030233227757
+    },
+    {
+      "fecha_iso": "2026-12-10",
+      "fecha_publicada": "10/12/2026",
+      "code": "AUD",
+      "pair": "AUDUSD",
+      "pais": "Australia",
+      "moneda": "Dólar Australiano",
+      "tc_pen": 2.263278,
+      "tc_usd": 0.6516780881082638
+    },
+    {
+      "fecha_iso": "2026-12-10",
+      "fecha_publicada": "10/12/2026",
+      "code": "BOB",
+      "pair": "BOBUSD",
+      "pais": "Bolivia, Estado Plurinacional de",
+      "moneda": "Boliviano",
+      "tc_pen": 0.288217,
+      "tc_usd": 0.0829879067088972
+    },
+    {
+      "fecha_iso": "2026-12-10",
+      "fecha_publicada": "10/12/2026",
+      "code": "BRL",
+      "pair": "BRLUSD",
+      "pais": "Brasil",
+      "moneda": "Real",
+      "tc_pen": 0.602659,
+      "tc_usd": 0.17352692196947883
+    },
+    {
+      "fecha_iso": "2026-12-10",
+      "fecha_publicada": "10/12/2026",
+      "code": "CAD",
+      "pair": "CADUSD",
+      "pais": "Canadá",
+      "moneda": "Dólar Canadiense",
+      "tc_pen": 2.411974,
+      "tc_usd": 0.69449294558019
+    },
+    {
+      "fecha_iso": "2026-12-10",
+      "fecha_publicada": "10/12/2026",
+      "code": "CLP",
+      "pair": "CLPUSD",
+      "pais": "Chile",
+      "moneda": "Peso Chileno",
+      "tc_pen": 0.003341,
+      "tc_usd": 0.0009619925136769363
+    },
+    {
+      "fecha_iso": "2026-12-10",
+      "fecha_publicada": "10/12/2026",
+      "code": "CNH",
+      "pair": "CNHUSD",
+      "pais": "China",
+      "moneda": "Yuan",
+      "tc_pen": 0.520144,
+      "tc_usd": 0.14976792398502736
+    },
+    {
+      "fecha_iso": "2026-12-10",
+      "fecha_publicada": "10/12/2026",
+      "code": "CNH",
+      "pair": "CNHUSD",
+      "pais": "China",
+      "moneda": "Yuan Chino Off-Shore",
+      "tc_pen": 0.519717,
+      "tc_usd": 0.14964497552548228
+    },
+    {
+      "fecha_iso": "2026-12-10",
+      "fecha_publicada": "10/12/2026",
+      "code": "COP",
+      "pair": "COPUSD",
+      "pais": "Colombia",
+      "moneda": "Peso Colombiano",
+      "tc_pen": 0.000983,
+      "tc_usd": 0.0002830405989058451
+    },
+    {
+      "fecha_iso": "2026-12-10",
+      "fecha_publicada": "10/12/2026",
+      "code": "KRW",
+      "pair": "KRWUSD",
+      "pais": "Corea, República de (Sur)",
+      "moneda": "Won Surcoreano",
+      "tc_pen": 0.002608,
+      "tc_usd": 0.0007509357903829543
+    },
+    {
+      "fecha_iso": "2026-12-10",
+      "fecha_publicada": "10/12/2026",
+      "code": "USD",
+      "pair": "USDPEN",
+      "pais": "Ecuador",
+      "moneda": "Dólar de N.A.",
+      "tc_pen": 3.473,
+      "tc_usd": 3.473
+    },
+    {
+      "fecha_iso": "2026-12-10",
+      "fecha_publicada": "10/12/2026",
+      "code": "USD",
+      "pair": "USDPEN",
+      "pais": "Estados Unidos de América",
+      "moneda": "Dólar de N.A.",
+      "tc_pen": 3.473,
+      "tc_usd": 3.473
+    },
+    {
+      "fecha_iso": "2026-12-10",
+      "fecha_publicada": "10/12/2026",
+      "code": "HKD",
+      "pair": "HKDUSD",
+      "pais": "Hong Kong",
+      "moneda": "Dólar de Hong Kong",
+      "tc_pen": 0.443353,
+      "tc_usd": 0.1276570688165851
+    },
+    {
+      "fecha_iso": "2026-12-10",
+      "fecha_publicada": "10/12/2026",
+      "code": "INR",
+      "pair": "INRUSD",
+      "pais": "India",
+      "moneda": "Rupia de la India",
+      "tc_pen": 0.037439,
+      "tc_usd": 0.010780017276130148
+    },
+    {
+      "fecha_iso": "2026-12-10",
+      "fecha_publicada": "10/12/2026",
+      "code": "JPY",
+      "pair": "JPYUSD",
+      "pais": "Japón",
+      "moneda": "Yen Japonés",
+      "tc_pen": 0.021498,
+      "tc_usd": 0.006190037431615318
+    },
+    {
+      "fecha_iso": "2026-12-10",
+      "fecha_publicada": "10/12/2026",
+      "code": "MXN",
+      "pair": "MXNUSD",
+      "pais": "México",
+      "moneda": "Peso Mexicano",
+      "tc_pen": 0.173754,
+      "tc_usd": 0.05002994529225453
+    },
+    {
+      "fecha_iso": "2026-12-10",
+      "fecha_publicada": "10/12/2026",
+      "code": "NOK",
+      "pair": "NOKUSD",
+      "pais": "Noruega",
+      "moneda": "Corona Noruega",
+      "tc_pen": 0.350092,
+      "tc_usd": 0.10080391592283329
+    },
+    {
+      "fecha_iso": "2026-12-10",
+      "fecha_publicada": "10/12/2026",
+      "code": "PYG",
+      "pair": "PYGUSD",
+      "pais": "Paraguay",
+      "moneda": "Guaraní",
+      "tc_pen": 0.000556,
+      "tc_usd": 0.0001600921393607832
+    },
+    {
+      "fecha_iso": "2026-12-10",
+      "fecha_publicada": "10/12/2026",
+      "code": "GBP",
+      "pair": "GBPUSD",
+      "pais": "Reino Unido",
+      "moneda": "Libra Esterlina",
+      "tc_pen": 4.489981,
+      "tc_usd": 1.292824935214512
+    },
+    {
+      "fecha_iso": "2026-12-10",
+      "fecha_publicada": "10/12/2026",
+      "code": "SGD",
+      "pair": "SGDUSD",
+      "pais": "Singapur",
+      "moneda": "Dólar de Singapur",
+      "tc_pen": 2.677923,
+      "tc_usd": 0.7710691045205874
+    },
+    {
+      "fecha_iso": "2026-12-10",
+      "fecha_publicada": "10/12/2026",
+      "code": "SEK",
+      "pair": "SEKUSD",
+      "pais": "Suecia",
+      "moneda": "Corona Sueca",
+      "tc_pen": 0.331786,
+      "tc_usd": 0.09553296861503024
+    },
+    {
+      "fecha_iso": "2026-12-10",
+      "fecha_publicada": "10/12/2026",
+      "code": "CHF",
+      "pair": "CHFUSD",
+      "pais": "Suiza",
+      "moneda": "Franco Suizo",
+      "tc_pen": 4.018282,
+      "tc_usd": 1.1570060466455514
+    },
+    {
+      "fecha_iso": "2026-12-10",
+      "fecha_publicada": "10/12/2026",
+      "code": "THB",
+      "pair": "THBUSD",
+      "pais": "Tailandia",
+      "moneda": "Baht",
+      "tc_pen": 0.102082,
+      "tc_usd": 0.029393031960840775
+    },
+    {
+      "fecha_iso": "2026-12-10",
+      "fecha_publicada": "10/12/2026",
+      "code": "TRY",
+      "pair": "TRYUSD",
+      "pais": "Turquía",
+      "moneda": "Lira",
+      "tc_pen": 0.067977,
+      "tc_usd": 0.01957299164987043
+    },
+    {
+      "fecha_iso": "2026-12-10",
+      "fecha_publicada": "10/12/2026",
+      "code": "EUR",
+      "pair": "EURUSD",
+      "pais": "Unión",
+      "moneda": "Europea Euro",
+      "tc_pen": 3.745686,
+      "tc_usd": 1.0785159804203859
+    },
+    {
+      "fecha_iso": "2026-12-10",
+      "fecha_publicada": "10/12/2026",
+      "code": "UYU",
+      "pair": "UYUUSD",
+      "pais": "Uruguay",
+      "moneda": "Peso Uruguayo",
+      "tc_pen": 0.084092,
+      "tc_usd": 0.024213072271811114
     }
   ],
   "dates": [
@@ -59455,6 +59743,13 @@
       "fecha_iso": "2026-12-07",
       "fecha_publicada": "07/12/2026",
       "file": "tc_contable_2026-12-07.json",
+      "rows": 42,
+      "source_used": "directo"
+    },
+    {
+      "fecha_iso": "2026-12-10",
+      "fecha_publicada": "10/12/2026",
+      "file": "tc_contable_2026-12-10.json",
       "rows": 42,
       "source_used": "directo"
     }
