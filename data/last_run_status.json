@@ -1,6 +1,6 @@
 {
-  "ok": false,
-  "message": "WARNING: No se pudo actualizar hoy. Se conserva data previa. Detalle: No se parsearon filas de TC",
-  "source": null,
-  "generated_utc": "2026-12-11T10:58:49.137861+00:00"
+  "ok": true,
+  "message": "OK | source=directo | fecha=10/12/2026 | filas=42",
+  "source": "directo",
+  "generated_utc": "2026-12-11T11:21:57.181723+00:00"
 }
