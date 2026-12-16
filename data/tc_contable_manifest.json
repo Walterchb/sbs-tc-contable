@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-15T20:03:33.035354+00:00",
+  "generated_utc": "2026-12-16T04:43:23.134646+00:00",
   "history_file": "tc_contable_history.json",
   "history_csv": "tc_contable_history.csv",
-  "count_dates": 205,
+  "count_dates": 206,
   "range": {
     "from": "2026-02-13",
-    "to": "2026-12-14"
+    "to": "2026-12-15"
   },
   "pairs": [
     "USDPEN",
@@ -238,6 +238,7 @@
     "tc_contable_2026-12-07.json",
     "tc_contable_2026-12-10.json",
     "tc_contable_2026-12-11.json",
-    "tc_contable_2026-12-14.json"
+    "tc_contable_2026-12-14.json",
+    "tc_contable_2026-12-15.json"
   ]
 }
