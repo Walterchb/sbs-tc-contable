@@ -1,0 +1,67 @@
+{
+  "schema": "sbs_tc_promedio.v2",
+  "source_url": "https://www.sbs.gob.pe/app/pp/sistip_portal/paginas/publicacion/tipocambiopromedio.aspx",
+  "fecha_publicada": "17/12/2026",
+  "fecha_iso": "2026-12-17",
+  "generated_utc": "2026-12-17T22:42:24.682425+00:00",
+  "source_used": "directo",
+  "hash": "ae95575e71cffe3486bd8062ae9b8e941cd648b12729bccff69fdab8cda3f4bb",
+  "tc_fix": 3.4702,
+  "oferta_demanda": [
+    {
+      "moneda": "Dólar de N.A.",
+      "compra": 3.468,
+      "venta": 3.474
+    },
+    {
+      "moneda": "Dólar Canadiense",
+      "compra": 2.204,
+      "venta": 2.41
+    },
+    {
+      "moneda": "Libra Esterlina",
+      "compra": 4.201,
+      "venta": 4.797
+    },
+    {
+      "moneda": "Yen Japonés",
+      "compra": null,
+      "venta": 0.023
+    },
+    {
+      "moneda": "Peso Mexicano",
+      "compra": 0.174,
+      "venta": 0.175
+    },
+    {
+      "moneda": "Franco Suizo",
+      "compra": 3.7,
+      "venta": 4.047
+    },
+    {
+      "moneda": "Euro",
+      "compra": 3.537,
+      "venta": 3.841
+    }
+  ],
+  "mesa_bcr": [
+    {
+      "operacion": "VENTA",
+      "promedio_ponderado": null,
+      "minimo": null,
+      "maximo": null
+    },
+    {
+      "operacion": "COMPRA",
+      "promedio_ponderado": null,
+      "minimo": null,
+      "maximo": null
+    }
+  ],
+  "mercado_profesional": [
+    {
+      "moneda": "Dólar de N.A.",
+      "promedio_ponderado": 3.4702
+    }
+  ]
+}
