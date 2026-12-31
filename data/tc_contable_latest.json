@@ -1,221 +1,216 @@
 {
   "fuente": "https://www.sbs.gob.pe/app/pp/SISTIP_PORTAL/Paginas/Publicacion/TipoCambioContable.aspx",
   "source_used": "directo",
-  "fecha_publicada": "30/12/2026",
-  "fecha_iso": "2026-12-30",
-  "generado_utc": "2026-12-31T17:50:43.890470+00:00",
-  "rows": 42,
-  "hash": "89fd326a5164bdec0f67fcefbdf214a23cfa5b6e999ef56cd6e7a2787da2486b",
+  "fecha_publicada": "31/12/2026",
+  "fecha_iso": "2026-12-31",
+  "generado_utc": "2026-12-31T22:59:56.451110+00:00",
+  "rows": 41,
+  "hash": "52c2fd7d4699066c51a94c4b642f5aef91c28565afc2f8f2db116484e694d89d",
   "data": [
     {
       "pais": "Argentina",
       "moneda": "Peso Argentino",
-      "tc": 0.002148
+      "tc": 0.002143
     },
     {
       "pais": "Australia",
       "moneda": "Dólar Australiano",
-      "tc": 2.264871
+      "tc": 2.259925
     },
     {
       "pais": "Bolivia, Estado Plurinacional de",
       "moneda": "Boliviano",
-      "tc": 0.296526
+      "tc": 0.294266
     },
     {
       "pais": "Brasil",
       "moneda": "Real",
-      "tc": 0.611317
+      "tc": 0.610942
     },
     {
       "pais": "Bulgaria",
       "moneda": "Lev",
-      "tc": 1.896888
+      "tc": 1.881606
     },
     {
       "pais": "Canadá",
       "moneda": "Dólar Canadiense",
-      "tc": 2.424307
+      "tc": 2.41389
     },
     {
       "pais": "Chile",
       "moneda": "Peso Chileno",
-      "tc": 0.003433
+      "tc": 0.003427
     },
     {
       "pais": "China",
       "moneda": "Yuan",
-      "tc": 0.525266
+      "tc": 0.52364
     },
     {
       "pais": "China",
       "moneda": "Yuan Chino Off-Shore",
-      "tc": 0.525235
+      "tc": 0.52335
     },
     {
       "pais": "Colombia",
       "moneda": "Peso Colombiano",
-      "tc": 0.001008
+      "tc": 0.001005
     },
     {
       "pais": "Corea, República de (Sur)",
       "moneda": "Won Surcoreano",
-      "tc": 0.002621
+      "tc": 0.002624
     },
     {
       "pais": "Costa Rica",
       "moneda": "Colón de Costa Rica",
-      "tc": 0.007824
+      "tc": 0.00779
     },
     {
       "pais": "Ecuador",
       "moneda": "Dólar de N.A.",
-      "tc": 3.499
+      "tc": 3.49
     },
     {
       "pais": "Emiratos Árabes Unidos",
       "moneda": "Dirham",
-      "tc": 0.952652
-    },
-    {
-      "pais": "Estados Unidos de América",
-      "moneda": "Dólar de N.A.",
-      "tc": 3.499
+      "tc": 0.950201
     },
     {
       "pais": "Federación Rusa (Rusia)",
       "moneda": "Rublo",
-      "tc": 0.042565
+      "tc": 0.042131
     },
     {
       "pais": "Filipinas",
       "moneda": "Peso de Filipinas",
-      "tc": 0.054483
+      "tc": 0.054339
     },
     {
       "pais": "Georgia",
       "moneda": "Lari Georgiano",
-      "tc": 1.365464
+      "tc": 1.359299
     },
     {
       "pais": "Guatemala",
       "moneda": "Quetzal",
-      "tc": 0.456913
+      "tc": 0.455651
     },
     {
       "pais": "Hong Kong",
       "moneda": "Dólar de Hong Kong",
-      "tc": 0.44622
+      "tc": 0.444954
     },
     {
       "pais": "India",
       "moneda": "Rupia de la India",
-      "tc": 0.037352
+      "tc": 0.037343
     },
     {
       "pais": "Indonesia",
       "moneda": "Rupia de Indonesia",
-      "tc": 0.000189
+      "tc": 0.000188
     },
     {
       "pais": "Japón",
       "moneda": "Yen Japonés",
-      "tc": 0.021554
+      "tc": 0.021425
     },
     {
       "pais": "Malasia",
       "moneda": "Dólar Malasio o Ringgit",
-      "tc": 0.83919
+      "tc": 0.835827
     },
     {
       "pais": "México",
       "moneda": "Peso Mexicano",
-      "tc": 0.175013
+      "tc": 0.174189
     },
     {
       "pais": "Namibia",
       "moneda": "Dólar Namibio",
-      "tc": 0.194726
+      "tc": 0.193545
     },
     {
       "pais": "Nigeria",
       "moneda": "Naira Nigeriana",
-      "tc": 0.002526
+      "tc": 0.002541
     },
     {
       "pais": "Noruega",
       "moneda": "Corona Noruega",
-      "tc": 0.34955
+      "tc": 0.347723
     },
     {
       "pais": "Panamá",
       "moneda": "Balboa",
-      "tc": 3.499
+      "tc": 3.49
     },
     {
       "pais": "Paraguay",
       "moneda": "Guaraní",
-      "tc": 0.00056
+      "tc": 0.000562
     },
     {
       "pais": "Polonia",
       "moneda": "Zloty Polaco",
-      "tc": 0.834963
+      "tc": 0.830299
     },
     {
       "pais": "Reino Unido",
       "moneda": "Libra Esterlina",
-      "tc": 4.445997
+      "tc": 4.42332
     },
     {
       "pais": "República Dominicana",
       "moneda": "Peso de República Dominicana",
-      "tc": 0.057023
+      "tc": 0.05711
     },
     {
       "pais": "Singapur",
       "moneda": "Dólar de Singapur",
-      "tc": 2.686371
+      "tc": 2.676792
     },
     {
       "pais": "Suecia",
       "moneda": "Corona Sueca",
-      "tc": 0.330614
+      "tc": 0.327557
     },
     {
       "pais": "Suiza",
       "moneda": "Franco Suizo",
-      "tc": 4.028784
+      "tc": 3.992679
     },
     {
       "pais": "Tailandia",
       "moneda": "Baht",
-      "tc": 0.103028
+      "tc": 0.102435
     },
     {
       "pais": "Taiwán, Provincia de China",
       "moneda": "Nuevo Dólar de Taiwan",
-      "tc": 0.105859
+      "tc": 0.105475
     },
     {
       "pais": "Turquía",
       "moneda": "Lira",
-      "tc": 0.067681
+      "tc": 0.067336
     },
     {
       "pais": "Unión",
       "moneda": "Europea Euro",
-      "tc": 3.710105
+      "tc": 3.680271
     },
     {
       "pais": "Uruguay",
       "moneda": "Peso Uruguayo",
-      "tc": 0.08469
+      "tc": 0.084671
     },
     {
       "pais": "Vietnam",
       "moneda": "Dong",
-      "tc": 0.000136
+      "tc": 0.000133
     }
   ]
 }
