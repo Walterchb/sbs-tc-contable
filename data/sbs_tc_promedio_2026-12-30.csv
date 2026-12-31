@@ -1,0 +1,9 @@
+﻿fecha_iso,fecha_publicada,tipo,moneda,operacion,compra,venta,promedio_ponderado,minimo,maximo
+2026-12-30,30/12/2026,oferta_demanda,Dólar de N.A.,,3.495,3.503,,,
+2026-12-30,30/12/2026,oferta_demanda,Dólar Canadiense,,2.267,2.441,,,
+2026-12-30,30/12/2026,oferta_demanda,Libra Esterlina,,,4.818,,,
+2026-12-30,30/12/2026,oferta_demanda,Franco Suizo,,,4.15,,,
+2026-12-30,30/12/2026,oferta_demanda,Euro,,3.594,3.75,,,
+2026-12-30,30/12/2026,mesa_bcr,Dólar de N.A.,VENTA,,,,,
+2026-12-30,30/12/2026,mesa_bcr,Dólar de N.A.,COMPRA,,,,,
+2026-12-30,30/12/2026,mercado_profesional,Dólar de N.A.,,,,3.503,,
